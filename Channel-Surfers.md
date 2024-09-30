@@ -1,4 +1,4 @@
-# Channel Surfers
+# Web Application
 
 <Insert better name> is a web application similar to YouTube and Reddit focused on delivering
 a high-quality, customizable, community-driven video content. We have effectively merged the
