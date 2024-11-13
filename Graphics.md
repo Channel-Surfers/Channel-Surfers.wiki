@@ -1,0 +1,1 @@
+All of our graphics are held within our dedicated graphics [repo](https://github.com/Channel-Surfers/graphics).
