@@ -1,5 +1,7 @@
 Welcome to the Channel-Surfers wiki!
 
+![image](https://github.com/user-attachments/assets/9f327b2a-5067-45d5-9013-173376756d00)
+
 ## Getting Started
 
 ### Requirements
